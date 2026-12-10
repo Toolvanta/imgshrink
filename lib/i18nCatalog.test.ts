@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { NON_EN_LOCALES } from "../../../packages/core/src/i18n.ts";
+import { NON_EN_LOCALES } from "../shared/core/i18n.ts";
 import { site } from "../site.config.ts";
 import { getLocaleDict, getLocalizedSite } from "./i18nCatalog.ts";
 
