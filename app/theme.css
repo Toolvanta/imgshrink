@@ -1,0 +1,185 @@
+/* Darkroom amber visual identity for Image Studio (README B11). Loaded after #shared/ui/styles.css. */
+
+:root {
+  --tk-brand: #FFB020;
+  --tk-brand-ink: #1A1306;
+  --tk-brand-hover: color-mix(in srgb, #FFB020 82%, #ffffff);
+  --tk-brand-soft: color-mix(in srgb, #FFB020 14%, #ffffff);
+  --tk-accent-2: #1F6F78;
+
+  --tk-ink: #1A1306;
+  --tk-ink-2: #241C0C;
+  --tk-ink-text: #FFFBF3;
+  --tk-ink-muted: #CFC3AF;
+
+  --tk-bg: #FFFBF3;
+  --tk-surface: #FFFFFF;
+  --tk-surface-2: #FAF4E6;
+  --tk-text: #1E1B16;
+  --tk-muted: #6B6257;
+  --tk-border: #EADFCC;
+  --tk-focus: #1F6F78;
+
+  --tk-radius: 14px;
+  --tk-radius-sm: 10px;
+  --tk-shadow: 0 1px 2px rgb(26 19 6 / 0.05), 0 6px 18px rgb(26 19 6 / 0.06);
+  --tk-shadow-lg: 0 14px 36px rgb(26 19 6 / 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --tk-brand: #FFB020;
+    --tk-brand-ink: #1A1306;
+    --tk-brand-soft: color-mix(in srgb, #FFB020 14%, #15120D);
+    --tk-accent-2: #5FC2CC;
+
+    --tk-ink: #1A1306;
+    --tk-ink-2: #241C0C;
+    --tk-ink-text: #F5EFE4;
+    --tk-ink-muted: #B5AA99;
+
+    --tk-bg: #15120D;
+    --tk-surface: #1F1A13;
+    --tk-surface-2: #282118;
+    --tk-text: #F5EFE4;
+    --tk-muted: #B5AA99;
+    --tk-border: #3A3226;
+    --tk-focus: #FFB020;
+    --tk-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px rgb(0 0 0 / 0.3);
+    --tk-shadow-lg: 0 18px 40px rgb(0 0 0 / 0.45);
+  }
+}
+
+.tk-tool {
+  position: relative;
+}
+
+.tk-tool::before,
+.tk-tool::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  border-color: var(--tk-accent-2);
+  border-style: solid;
+  opacity: 0.55;
+}
+
+.tk-tool::before {
+  top: 10px;
+  inset-inline-start: 10px;
+  border-width: 2px 0 0 2px;
+}
+
+.tk-tool::after {
+  bottom: 10px;
+  inset-inline-end: 10px;
+  border-width: 0 2px 2px 0;
+}
+
+.tk-hero a,
+.tk-prose a:not(.tk-btn) {
+  color: var(--tk-accent-2);
+}
+
+.tk-nav-panel a strong,
+.tk-related-card strong {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Home directory grid & image studio helpers */
+.is-cat-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.is-cat-card {
+  padding: 20px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius);
+  background: var(--tk-surface);
+}
+
+.is-cat-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: var(--tk-accent-2);
+}
+
+.is-cat-tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.is-cat-tools a {
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  text-decoration: none;
+  color: var(--tk-text);
+  background: var(--tk-surface-2);
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.is-cat-tools a strong {
+  color: var(--tk-text);
+  font-size: 15px;
+}
+
+.is-cat-tools a:hover {
+  border-color: var(--tk-brand);
+  background: var(--tk-brand-soft);
+  transform: translateY(-1px);
+}
+
+.is-cat-tools a span {
+  font-size: 13px;
+  color: var(--tk-muted);
+}
+
+.is-studio-split {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (min-width: 820px) {
+  .is-studio-split {
+    grid-template-columns: minmax(0, 1.35fr) minmax(260px, 1fr);
+  }
+}
+
+[data-locale="ur"] {
+  font-family: var(--font-ur), "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif;
+}
+
+[data-locale="ur"] h1,
+[data-locale="ur"] h2,
+[data-locale="ur"] h3 {
+  line-height: 1.55;
+}
+
+[data-locale="ar"] {
+  font-family: var(--font-ar), "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+
+[data-locale="hi"] {
+  font-family: var(--font-hi), "Mukta", "Nirmala UI", sans-serif;
+}
+
+[data-locale="zh"] {
+  font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans SC", system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-cat-tools a {
+    transition: none;
+  }
+}

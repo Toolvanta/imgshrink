@@ -1,0 +1,589 @@
+/* Resize & Crop: tool-specific styles. Colours come from the shared --tk-* variables only. */
+
+.rc-layout {
+  display: grid;
+  gap: 24px;
+}
+@media (min-width: 960px) {
+  .rc-layout.has-side {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
+    align-items: start;
+  }
+}
+.rc-side {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+.rc-group {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+}
+.rc-group > h3,
+.rc-group > legend {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.rc-group fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.rc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+.rc-row > .tk-field {
+  flex: 1 1 110px;
+  min-width: 0;
+}
+.rc-fields-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.rc-fields-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 12px;
+}
+.rc-note {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--tk-border);
+  border-left: 4px solid var(--tk-brand);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+  font-size: 14px;
+}
+.rc-note.is-warn {
+  border-left-color: var(--tk-danger);
+}
+.rc-note.is-ok {
+  border-left-color: var(--tk-success);
+}
+.rc-seg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rc-seg > button,
+.rc-chip {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 2px solid var(--tk-border);
+  border-radius: 999px;
+  background: var(--tk-surface);
+  color: var(--tk-text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.rc-seg > button:hover,
+.rc-chip:hover {
+  border-color: var(--tk-text);
+}
+.rc-seg > button[aria-pressed="true"],
+.rc-chip[aria-pressed="true"] {
+  border-color: var(--tk-ink);
+  background: var(--tk-brand);
+  color: var(--tk-ink);
+}
+.rc-seg > button:focus-visible,
+.rc-chip:focus-visible,
+.rc-anchor button:focus-visible {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-anchor {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 4px;
+}
+.rc-anchor button {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--tk-border);
+  border-radius: 8px;
+  background: var(--tk-surface);
+  cursor: pointer;
+}
+.rc-anchor button[aria-pressed="true"] {
+  border-color: var(--tk-ink);
+  background: var(--tk-brand);
+}
+.rc-colorrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.rc-colorrow input[type="color"] {
+  width: 48px;
+  height: 44px;
+  padding: 2px;
+  border: 2px solid var(--tk-border);
+  border-radius: 8px;
+  background: var(--tk-surface);
+  cursor: pointer;
+}
+.rc-swatch {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--tk-border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.rc-swatch[aria-pressed="true"] {
+  border-color: var(--tk-ink);
+  box-shadow: 0 0 0 3px var(--tk-brand);
+}
+
+/* Checkerboard behind transparent previews */
+.rc-checker {
+  background-color: var(--tk-surface);
+  background-image:
+    linear-gradient(45deg, color-mix(in srgb, var(--tk-text) 10%, transparent) 25%, transparent 25%),
+    linear-gradient(-45deg, color-mix(in srgb, var(--tk-text) 10%, transparent) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, color-mix(in srgb, var(--tk-text) 10%, transparent) 75%),
+    linear-gradient(-45deg, transparent 75%, color-mix(in srgb, var(--tk-text) 10%, transparent) 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+.rc-preview {
+  display: grid;
+  place-items: center;
+  min-height: 200px;
+  padding: 12px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  overflow: hidden;
+}
+.rc-preview img,
+.rc-preview canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 60vh;
+  height: auto;
+  width: auto;
+}
+.rc-compare {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.rc-compare figure {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+.rc-compare figcaption {
+  font-size: 13px;
+  color: var(--tk-muted);
+  font-weight: 600;
+}
+
+/* Thumbnail strip for batch files */
+.rc-thumbs {
+  display: flex;
+  gap: 8px;
+  padding: 4px 0;
+  overflow-x: auto;
+}
+.rc-thumbs button {
+  flex: 0 0 auto;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 3px solid var(--tk-border);
+  border-radius: 10px;
+  background: var(--tk-surface);
+  overflow: hidden;
+  cursor: pointer;
+}
+.rc-thumbs button[aria-pressed="true"] {
+  border-color: var(--tk-brand);
+}
+.rc-thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Crop stage ---------- */
+.rc-viewport {
+  max-height: 72vh;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  overflow: auto;
+  touch-action: pan-x pan-y;
+}
+.rc-stage {
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.rc-stage > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.rc-cropbox {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px solid var(--tk-brand);
+  box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--tk-ink) 58%, transparent);
+  cursor: move;
+  touch-action: none;
+}
+.rc-cropbox:focus-visible {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-cropbox.is-circle {
+  border-radius: 50%;
+}
+.rc-cropbox .rc-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background-image:
+    linear-gradient(to right, transparent calc(33.333% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(33.333% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(33.333% + 0.5px), transparent calc(33.333% + 0.5px), transparent calc(66.666% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(66.666% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(66.666% + 0.5px), transparent calc(66.666% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(33.333% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(33.333% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(33.333% + 0.5px), transparent calc(33.333% + 0.5px), transparent calc(66.666% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(66.666% - 0.5px), color-mix(in srgb, var(--tk-surface) 70%, transparent) calc(66.666% + 0.5px), transparent calc(66.666% + 0.5px));
+}
+.rc-handle {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  touch-action: none;
+}
+.rc-handle::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 2px solid var(--tk-ink);
+  border-radius: 4px;
+  background: var(--tk-brand);
+}
+.rc-handle:focus-visible::after {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-handle[data-h="nw"],
+.rc-handle[data-h="se"] {
+  cursor: nwse-resize;
+}
+.rc-handle[data-h="ne"],
+.rc-handle[data-h="sw"] {
+  cursor: nesw-resize;
+}
+.rc-handle[data-h="n"],
+.rc-handle[data-h="s"] {
+  cursor: ns-resize;
+}
+.rc-handle[data-h="e"],
+.rc-handle[data-h="w"] {
+  cursor: ew-resize;
+}
+.rc-zoombar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.rc-zoombar .tk-field {
+  flex: 1 1 160px;
+}
+
+/* ---------- Focus frame (cover crop with drag) ---------- */
+.rc-focus {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.rc-focus:focus-visible {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-focus:active {
+  cursor: grabbing;
+}
+.rc-focus > img {
+  position: absolute;
+  max-width: none;
+  pointer-events: none;
+}
+.rc-focus .rc-overlay {
+  position: absolute;
+  pointer-events: none;
+}
+.rc-safe {
+  position: absolute;
+  border: 2px dashed var(--tk-brand);
+  box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--tk-ink) 45%, transparent);
+  pointer-events: none;
+}
+.rc-circlemask {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--tk-ink) 55%, transparent);
+  pointer-events: none;
+}
+.rc-guide {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 2px dashed var(--tk-brand);
+  pointer-events: none;
+}
+.rc-guide > span {
+  position: absolute;
+  right: 4px;
+  top: 2px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--tk-ink);
+  color: var(--tk-ink-text);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Social presets grid */
+.rc-presetgrid {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+}
+.rc-presetgrid label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 2px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+  font-size: 14px;
+  cursor: pointer;
+}
+.rc-presetgrid label:has(input:checked) {
+  border-color: var(--tk-ink);
+  background: var(--tk-brand-soft);
+}
+.rc-presetgrid label:has(input:focus-visible) {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-presetgrid input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--tk-ink);
+}
+.rc-presetgrid small {
+  display: block;
+  color: var(--tk-muted);
+}
+.rc-cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.rc-card {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 12px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+}
+.rc-card h4 {
+  margin: 0;
+  font-size: 14px;
+}
+.rc-card .tk-muted {
+  font-size: 13px;
+}
+
+/* Print sheet preview */
+.rc-sheet {
+  position: relative;
+  margin: 0 auto;
+  border: 1px solid var(--tk-border);
+  background-color: var(--tk-surface);
+  box-shadow: var(--tk-shadow);
+  max-width: 100%;
+}
+.rc-sheet canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.rc-checklist {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rc-checklist li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 14px;
+}
+.rc-badge {
+  flex: 0 0 auto;
+  min-width: 48px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--tk-success);
+  color: var(--tk-surface);
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+.rc-badge.is-warn {
+  background: var(--tk-danger);
+}
+.rc-badge.is-info {
+  background: var(--tk-muted);
+}
+.rc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.rc-table-scroll {
+  overflow-x: auto;
+}
+
+/* Rotate tool: live preview with grid and the level-line tool */
+.rc-previewbox {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  line-height: 0;
+}
+.rc-previewbox[data-drawing] {
+  cursor: crosshair;
+  touch-action: none;
+}
+.rc-gridlines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--tk-surface) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--tk-surface) 70%, transparent) 1px, transparent 1px);
+  background-size: 12.5% 12.5%;
+  mix-blend-mode: difference;
+}
+.rc-horizon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.rc-horizon line {
+  stroke: var(--tk-brand);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+/* Passport tool: frame with guides */
+.rc-idframe {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid var(--tk-ink);
+  background: var(--tk-surface);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.rc-idframe[data-marking] {
+  cursor: crosshair;
+}
+.rc-idframe:focus-visible {
+  outline: 3px solid var(--tk-focus);
+  outline-offset: 2px;
+}
+.rc-idcanvas,
+.rc-idcanvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.rc-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 2px dashed var(--tk-brand);
+  border-bottom: 2px dashed var(--tk-brand);
+  background: color-mix(in srgb, var(--tk-brand) 22%, transparent);
+  pointer-events: none;
+}
+.rc-band > span {
+  position: absolute;
+  left: 4px;
+  top: 2px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--tk-ink);
+  color: var(--tk-ink-text);
+  font-size: 11px;
+  font-weight: 700;
+}
+.rc-vline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-left: 1px dashed var(--tk-brand);
+  pointer-events: none;
+}
+.rc-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border: 3px solid var(--tk-surface);
+  border-radius: 50%;
+  background: var(--tk-ink);
+  pointer-events: none;
+}
+.rc-idframe .rc-guide > span {
+  right: auto;
+  left: 4px;
+}

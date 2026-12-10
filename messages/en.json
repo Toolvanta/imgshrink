@@ -1,0 +1,235 @@
+{
+  "ui": {
+    "brandName": "Image Studio",
+    "heroEyebrow": "Private browser darkroom - 33 image tools",
+    "heroTitle": "Private browser image tools - convert, compress, resize & print",
+    "heroIntro": "Every tool runs 100% locally in your browser using HTML5 Canvas and lazy WebAssembly. Drop photos in PNG, JPG, WebP, HEIC, AVIF, BMP, ICO, SVG, or TIFF with zero uploads.",
+    "directoryHeading": "All 33 free image tools",
+    "directoryIntro": "Pick any workflow below or open the converter right on this page.",
+    "blogHeading": "Practical image & portal guides",
+    "openTool": "Open tool",
+    "footerOwner": "Built by Shoaib Arif",
+    "switchSuggestion": "This page is available in {language}.",
+    "switchButton": "Switch to {language}",
+    "dismiss": "Dismiss"
+  },
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "sponsors": "Sponsors",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "cookieSettings": "Cookie settings",
+    "terms": "Terms",
+    "disclaimer": "Disclaimer"
+  },
+  "groups": {
+    "Convert & Compress": "Convert & Compress",
+    "Resize & Crop": "Resize & Crop",
+    "Edit & Watermark": "Edit & Watermark",
+    "Passport, Print & Forms": "Passport, Print & Forms",
+    "Inspect & Batch": "Inspect & Batch"
+  },
+  "tools": {
+    "": {
+      "name": "Image Converter",
+      "h1": "Free Image Converter - PNG, JPG, WebP, HEIC & AVIF",
+      "description": "Convert PNG, JPG, WebP, HEIC, AVIF, BMP, ICO, SVG and TIFF locally in your browser.",
+      "intro": "Change formats, flatten transparent backgrounds onto solid colors, preserve or strip EXIF metadata, and save whole folders as a ZIP."
+    },
+    "image-compressor": {
+      "name": "Image Compressor",
+      "h1": "Compress JPG, PNG & WebP Images in Browser",
+      "description": "Shrink photos and UI images quickly with live visual quality controls and before/after comparison.",
+      "intro": "Slide visual quality, cap max dimensions, compare before and after pixels side by side, and export smaller JPG, WebP, or AVIF copies locally."
+    },
+    "compress-to-target-size": {
+      "name": "Compress to Target Size",
+      "h1": "Compress Image to Exact KB Size - 20 KB, 50 KB, 100 KB",
+      "description": "Hit exact portal KB ceilings or min-to-max byte bands automatically without guessing sliders.",
+      "intro": "Pick an exam or visa KB cap, enable Range or Signature mode if needed, and let binary search find the sharpest quality under the limit."
+    },
+    "bulk-renamer": {
+      "name": "Bulk Image Renamer",
+      "h1": "Bulk Rename Photos Offline - EXIF Date, Sequence & Find/Replace",
+      "description": "Rename batches of images cleanly by EXIF date taken, sequence padding, case rules, or regex.",
+      "intro": "Reorder files by camera EXIF date or filename, apply clean naming templates, catch duplicate collisions early, and download one renamed ZIP."
+    },
+    "duplicate-image-finder": {
+      "name": "Duplicate Image Finder",
+      "h1": "Duplicate Photo Finder - Find Exact & Similar Burst Shots",
+      "description": "Scan photo folders for identical and visually similar copies using fast 64-bit dHash perceptual matching.",
+      "intro": "Adjust sensitivity for resized copies or burst shots, keep the sharpest copy automatically, and export unique keepers in one ZIP."
+    },
+    "watermark-studio": {
+      "name": "Watermark Studio",
+      "h1": "Watermark Photos Online - Text, PNG Logo & Tiled Batch",
+      "description": "Stamp corner copyright marks, brand PNG logos, or diagonal tiled watermarks onto batches.",
+      "intro": "Protect product shots or portfolio proofs with corner stamps, contrast plates, RTL text support, or diagonal proof grids locally."
+    },
+    "add-text-to-image": {
+      "name": "Add Text to Image",
+      "h1": "Add Text to Image Online - Captions & Urdu/Arabic RTL Support",
+      "description": "Layer crisp multi-line typography, outlines, rounded cards, and RTL text onto photos.",
+      "intro": "Add readable titles, stamps, or bilingual Urdu/Arabic labels with contrast plates and stroke outlines directly in your browser."
+    },
+    "filters-and-adjustments": {
+      "name": "Filters & Adjustments",
+      "h1": "Photo Filters & Color Adjustments - Brightness, Contrast & Warmth",
+      "description": "Balance lighting, warmth, saturation, and edge crispness across photo batches.",
+      "intro": "Pick curated darkroom looks or fine-tune exposure, warmth, sharpen, and soft blur with a split comparison slider."
+    },
+    "borders-and-rounded-corners": {
+      "name": "Borders & Rounded Corners",
+      "h1": "Add Photo Borders & Rounded Transparent PNG Corners",
+      "description": "Wrap images in matte borders, round corners to circles, or add Polaroid caption frames.",
+      "intro": "Round avatars smoothly with alpha transparency, add gallery mats or soft shadows, and frame batch assets cleanly."
+    },
+    "grain-and-vignette": {
+      "name": "Grain & Vignette",
+      "h1": "Film Grain & Vignette Photo Editor - Classic Darkroom Finish",
+      "description": "Blend tactile monochrome film grain and radial or soft edge vignetting locally.",
+      "intro": "Dither flat gradients and draw focus to portraits using realistic film grain texture and smooth lens darkening."
+    },
+    "image-resizer": {
+      "name": "Image Resizer",
+      "h1": "Resize Image to Exact Pixels, CM, MM or Inches Offline",
+      "description": "Resize photos accurately with Lanczos sharpness, DPI metadata, and cover or contain framing.",
+      "intro": "Switch between pixels, print centimetres, millimetres, inches, or percentage and export crisp batch downloads."
+    },
+    "image-cropper": {
+      "name": "Image Cropper",
+      "h1": "Crop Images Freeform, Fixed Ratio, Circle or Auto-Trim",
+      "description": "Frame exact crops, circular transparent avatars, or automatic border trims privately.",
+      "intro": "Drag aspect handles, align to rule-of-thirds or golden grids, crop circular avatars, or auto-trim uniform borders."
+    },
+    "rotate-flip-and-straighten": {
+      "name": "Rotate, Flip & Straighten",
+      "h1": "Rotate, Mirror & Level Tilted Photos in 0.1 Degree Steps",
+      "description": "Fix sideways phone EXIF orientation losslessly or straighten horizons cleanly.",
+      "intro": "Rotate JPEGs losslessly, bake orientation upright for older apps, mirror left/right, or level horizons cleanly."
+    },
+    "social-media-resizer": {
+      "name": "Social Media Resizer",
+      "h1": "Social Media Resizer - Instagram, YouTube, LinkedIn, X & TikTok",
+      "description": "Turn one hero photo into verified 2026 platform sizes with focal controls and safe zones.",
+      "intro": "Pick platforms, preview circular or UI safe zones, set custom focus per format, and download a ready ZIP."
+    },
+    "passport-and-id-photo-maker": {
+      "name": "Passport & ID Photo Maker",
+      "h1": "Passport & ID Photo Maker - US, UK, EU, Pakistan, India Rules",
+      "description": "Frame compliant ID headshots with head guides, light backdrops, and printable sheets.",
+      "intro": "Choose official country dimensions, align chin-to-crown guides, whiten plain walls, and export digital or print layouts."
+    },
+    "photo-print-layout": {
+      "name": "Photo Print Layout",
+      "h1": "Photo Print Sheet Maker - Pack A4, Letter & 4x6 Pages at 300 DPI",
+      "description": "Arrange mixed wallet, 4x6, 5x7, and passport photos onto printable 300 DPI PDF or JPG sheets.",
+      "intro": "Pack exact-millimetre copies automatically onto photo paper with optional cut marks cleanly inside your browser."
+    },
+    "heic-to-jpg": {
+      "name": "HEIC to JPG Converter",
+      "h1": "HEIC to JPG Converter - Open iPhone HEIC Photos Locally",
+      "description": "Decode Apple iPhone .heic and .heif shots into standard JPG, PNG, or WebP offline.",
+      "intro": "Convert HEIC phone albums seamlessly via lazy WASM with zero cloud uploads."
+    },
+    "photo-kb-size-for-forms": {
+      "name": "Exam & Form Photo KB Resizer",
+      "h1": "Resize Application Photo to 20 KB to 50 KB for Portals",
+      "description": "Match strict exam, scholarship, and government form pixel and KB bands together.",
+      "intro": "Pick tested portal presets like 350 x 450 px (20 to 50 KB) and hit required bounds on the first try."
+    },
+    "signature-resizer": {
+      "name": "Signature Resizer",
+      "h1": "Resize Signature Image to 140x60 px Under 20 KB",
+      "description": "Auto-trim margins, whiten paper shadows, sharpen ink strokes, and fit strict form limits.",
+      "intro": "Clean phone photos of handwritten signatures onto pure white paper or transparent PNG in one click."
+    },
+    "photo-and-signature-combiner": {
+      "name": "Photo & Signature Combiner",
+      "h1": "Combine Photo & Signature into One Portal JPG",
+      "description": "Join portrait photo and signature vertically or side-by-side under strict KB ceilings.",
+      "intro": "Merge an ID photo and signature cleanly with optional name/date footer text for form submissions."
+    },
+    "webp-to-png-jpg": {
+      "name": "WebP to PNG & JPG Converter",
+      "h1": "Convert WebP Files Back to PNG or JPG in Batch",
+      "description": "Turn browser .webp files into standard JPGs or transparent PNGs offline.",
+      "intro": "Fix WebP incompatibility in older Office suites and strict forms locally."
+    },
+    "add-background-to-png": {
+      "name": "Add Background to PNG",
+      "h1": "Fill Transparent PNG with Solid Color, Gradient or Photo",
+      "description": "Composite cutouts over hex colors, linear gradients, or studio scenes locally.",
+      "intro": "Give transparent logos or product cutouts polished backgrounds and margin padding."
+    },
+    "make-image-square": {
+      "name": "Make Image Square",
+      "h1": "Make Any Photo 1:1 Square Without Cropping",
+      "description": "Fit tall or wide images into square frames with blurred bars, solid fill, or alpha space.",
+      "intro": "Pad pictures cleanly to 1080 x 1080 or original resolution without cutting subjects off."
+    },
+    "trim-transparent-png": {
+      "name": "Transparent PNG Trimmer",
+      "h1": "Trim Empty Transparent Padding Around PNGs in Batch",
+      "description": "Auto-crop wasted alpha space or white margins around icons, cutouts, and logos.",
+      "intro": "Snap canvas edges tightly around content pixels with optional uniform margin."
+    },
+    "batch-image-resizer": {
+      "name": "Batch Image Resizer",
+      "h1": "Batch Resize Dozens or Hundreds of Images to ZIP",
+      "description": "Apply uniform pixel caps or percentage scaling across large folders safely.",
+      "intro": "Process big product and event folders cleanly into a single organized ZIP archive."
+    },
+    "make-color-transparent": {
+      "name": "Make Color Transparent",
+      "h1": "Eyedropper Color Eraser - Turn Solid Backdrops Transparent",
+      "description": "Click any background shade to erase it with tunable tolerance and soft edge feathering.",
+      "intro": "Convert logos, signatures, and flat-color shots into clean transparent PNGs or WebPs."
+    },
+    "visa-photo-checker": {
+      "name": "Visa & Passport Photo Checker",
+      "h1": "Check Passport & Visa Photo Compliance Locally",
+      "description": "Test format, ratio, 300 DPI readiness, KB cap, and backdrop brightness offline.",
+      "intro": "Validate digital ID shots against official US, UK, Schengen, Pakistan, India, and Gulf rules."
+    },
+    "avif-converter": {
+      "name": "AVIF Converter",
+      "h1": "AVIF Image Converter - Decode & Export AVIF Locally",
+      "description": "Read AVIF assets into JPG, PNG, or WebP and export native AVIF on supported browsers.",
+      "intro": "Handle next-generation AVIF photos offline with automatic codec detection."
+    },
+    "sharpen-and-denoise": {
+      "name": "Image Sharpener & Denoiser",
+      "h1": "Sharpen Soft Images & Smooth Sensor Noise Locally",
+      "description": "Clean grainy flat shadows first, then apply unsharp masking with 2x comparison zoom.",
+      "intro": "Rescue slightly soft text scans and noisy evening shots right inside the browser."
+    },
+    "grayscale-for-printing": {
+      "name": "Grayscale for Printing",
+      "h1": "Convert Documents to Ink-Saving Grayscale for Printers",
+      "description": "Lift dim scanned paper backgrounds while keeping printed text crisp black.",
+      "intro": "Save printer toner and cut file bloat before printing worksheets, IDs, or receipts."
+    },
+    "extend-image-canvas": {
+      "name": "Extend Image Canvas",
+      "h1": "Extend Image Canvas Margins on Any Side",
+      "description": "Add top, right, bottom, or left pixel space with solid, blurred, or alpha padding.",
+      "intro": "Open up room for captions or expand portraits into 16:9 widescreens cleanly."
+    },
+    "bmp-ico-converter": {
+      "name": "BMP & ICO Icon Converter",
+      "h1": "Build Multi-Size .ICO Favicons & Convert 24-Bit BMP",
+      "description": "Package 16 to 256 px PNG icons into favicon.ico, export BMP, or extract ICO frames.",
+      "intro": "Native TypeScript Windows bitmap and favicon codecs running 100% locally."
+    },
+    "photo-grid-overlay": {
+      "name": "Photo Composition Grid Overlay",
+      "h1": "Rule of Thirds & Golden Ratio Composition Grid Checker",
+      "description": "Overlay Rule of Thirds, Phi grid, or Golden Triangles onto photos and export guides.",
+      "intro": "Check framing balance along classic photography guides and export clean reference sheets."
+    }
+  }
+}
