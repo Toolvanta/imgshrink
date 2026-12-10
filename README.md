@@ -9,7 +9,7 @@ Image Studio is a free, browser-only image workbench for people who need a photo
 | Folder | `.` (repo root) |
 | Live URL | https://imgshrink.netlify.app |
 | Category | A. Image |
-| Sister projects | Photo Magic (`picfixer`, picfixer.netlify.app), Collage, GIF & Mockup Desk (`gifdesk`, gifdesk.netlify.app), Image Tools (`pixelkit`, pixelkit.netlify.app) |
+| Sister projects | Photo Magic (`picfixer`, picfixer.netlify.app), Collage, GIF & Mockup Desk (`gifdesk`, gifdesk.netlify.app), Image Tools (`pixelkit`, toolvanta-pixelkit.netlify.app) |
 | Local dev | http://localhost:4001 (`npm run dev`, which runs `next dev -p 4001`) |
 | Tools ready | 33 of 33 (`ready: true` on every tool in `site.config.ts`) |
 | Layout archetype | `studio` |
